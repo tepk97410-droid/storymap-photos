@@ -44,7 +44,7 @@ L.tileLayer(esri+'World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoo
 const lines={'逢甲':[[24.17598,120.64571],[24.17643,120.64649],[24.17880,120.64636]],'東海':[[24.18264,120.59291],[24.18146,120.59256],[24.18099,120.58992]]};
 for(const a of ['東海']){L.polyline(lines[a],{color:'#0e5c4f',weight:9,opacity:.25}).addTo(map);}
 let area='東海';const off=new Set();
-const PIN_Z=17;
+const PIN_Z=0;
 const popup=p=>{const s=(p.r!=null?`★ ${p.r.toFixed(1)}`:'')+(p.v!=null?`（${p.v.toLocaleString()} 則評論）`:'');
   return `<div class="pop"><img src="${p.img}" alt="${p.n}"><b>${p.n}</b><div class="m">${p.a} #${String(p.no).padStart(3,'0')}｜${p.c}${p.k?'｜'+p.k:''}<br>${s}</div></div>`;};
 const markers=P.map(p=>{
