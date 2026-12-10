@@ -64,6 +64,6 @@ function draw(fit){
   if(fit){const pts=P.filter(p=>area==='全部'||p.a===area).map(p=>[p.lat,p.lng]);map.fitBounds(pts,{padding:[30,30],maxZoom:18});}
 }
 document.getElementById('cats').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;const k=c.dataset.c;off.has(k)?off.delete(k):off.add(k);draw(false);};
-draw(true);
+draw(true);draw(false);
 map.on('zoomend',()=>draw(false));
 </script></body></html>
